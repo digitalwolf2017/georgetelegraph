@@ -1,0 +1,121 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Data.SqlClient;
+using System.Data;
+
+public partial class filmtelevision : System.Web.UI.UserControl
+{
+    SendMailClass sendmail = new SendMailClass();
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (!IsPostBack)
+        {
+
+
+            DAL_GSTGlobal GLOBAL = new DAL_GSTGlobal();
+            GLOBAL.SelectBranchDetailLP(ref ddlbranch);
+        }
+    }
+    protected void btnSave_Click(object sender, EventArgs e)
+    {
+
+        try
+        {
+            if (string.IsNullOrEmpty(txtName.Text))
+            {
+                lblMsg1.Text = "Enter Your Name";
+                return;
+            }
+            if (string.IsNullOrEmpty(txtEmail.Text))
+            {
+                lblMsg1.Text = "Enter Mail Id";
+                return;
+            }
+            if (string.IsNullOrEmpty(txtPhone.Text))
+            {
+
+                lblMsg1.Text = "Enter Contact No";
+                return;
+            }
+            if ((txtPhone.Text.Length != 10))
+            {
+
+                lblMsg1.Text = "Enter Contact No";
+                return;
+            }
+            if (string.IsNullOrEmpty(txtPlace.Text))
+            {
+                lblMsg1.Text = "Enter Your Place";
+                return;
+            }
+            if (ddlbranch.SelectedIndex <= 0)
+            {
+                lblMsg1.Text = ("Select Preferred Branch");
+                return;
+            }
+            if (ddlCourses.SelectedIndex <= 0)
+            {
+                lblMsg1.Text = "Select Courses";
+                return;
+            }
+            string MailBody = "";
+            string heading = "Accounts and Finance department";
+
+            if (!CheckBadWords.containsBadWords(txtEmail.Text))
+            {
+                //if (!CheckBadWords.containsBadWords(txtComments.Text))
+                {
+
+                    //MailBody = sendmail.GetMailBody(heading, txtName.Text, txtEmail.Text, txtPhone.Text, txtPlace.Text, ddlCourses.SelectedValue, txtComments.Text, "");
+
+                    //bool y = sendmail.SendMail("", "New Student Enquiry:" + heading + "(www.georgetelegraph.org)", MailBody);
+                    //sendmail.GetMailedData(txtName.Text, txtEmail.Text, txtPhone.Text, txtPlace.Text, ddlCourses.SelectedValue, txtComments.Text, "", "WEBSITE", "", heading);
+                    MailBody = sendmail.GetMailBody(heading, txtName.Text, txtEmail.Text, txtPhone.Text, txtPlace.Text, ddlCourses.SelectedValue, txtComments.Text, ddlbranch.SelectedItem.Text);
+
+                    bool y = sendmail.SendMail("", "New Student Enquiry:" + heading + "(www.georgetelegraph.org)", MailBody);
+                    string UTM_Source = "";
+                    if (Request.QueryString != null)
+                    {
+                        if (Request.QueryString["utm_source"] != null)
+                        {
+                            if (Request.QueryString["utm_source"].ToString() != "")
+                            {
+                                UTM_Source = Request.QueryString["utm_source"].ToString();
+                            }
+                        }
+                    }
+                    string preferredBranch = "0";
+                    if (ddlbranch.SelectedIndex > 0)
+                    {
+                        preferredBranch = ddlbranch.SelectedValue;
+                    }
+                    sendmail.GetMailedDataLP(txtName.Text, txtEmail.Text, txtPhone.Text, txtPlace.Text, ddlCourses.SelectedValue, txtComments.Text, "", "WEBSITE", UTM_Source, ddlbranch.SelectedItem.Text, preferredBranch);//, "", heading);
+
+                    if (y)
+                    {
+                        //lblMsg.Text = "Thank you for your query. We will reach you ASAP.";
+                        Response.Redirect("thankyoulp.html");
+                        //MessageBox.ShowUp(sender, "Registration Successfull.<br/><b>Thank You </b>" + Session["Newusername"].ToString().Trim() + "<br/><b>Login Id: </b>" + Session["UserMobileNo"].ToString().Trim() + "<br/><b>Password: </b>" + Session["Newpassword"].ToString() + "<br/> Please Note Your Login Id and Password for future use.");
+                    }
+                    else
+                    {
+                        Response.Redirect("thankyoulp.html");
+                    }
+                }
+                //else
+                //{
+                //    lblMsg.Text = "Mail Not Sent, Suspicious Msg Content";
+                //}
+            }
+        }
+        catch (Exception ex)
+        {
+            lblMsg.Text = ex.Message;
+            //MessageBox.ShowUp(sender, ex.Message);
+        }
+    }
+}

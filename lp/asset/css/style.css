@@ -1,0 +1,1049 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* header */
+
+.bg-blue {
+    width: 100%;
+    background-color: #1B1464;
+}
+
+.logo {
+    width: 350px;
+    height: 100px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    padding-bottom: 20px;
+}
+
+/* BANNER */
+
+.banner{
+    width: 100%;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+}
+    
+.admission {
+    
+    display: block;
+  
+   
+   
+}
+.success p{
+   text-align: center;
+}
+
+.ban span{
+    display: block !important;
+}
+.ban span img {
+   width: 100%;
+   padding-top: 0px;
+
+}
+.ban2 span{
+    display: block !important;
+}
+
+.ban2 span img {
+   width: 150%;
+   padding-bottom: 20px;
+
+}
+.admission img {
+    width: 55%;
+    padding-bottom: 20px;
+    margin-left: 260px;
+    padding-top: 50px;
+   }
+
+.cc input{
+    width: 60%;
+    padding: 10px 10px;
+    margin-bottom: 20px;
+    border: 0px;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(119, 119, 119);
+    outline: none;
+    margin-left: 250px;
+}
+.cc select{
+    width: 60%;
+    padding: 15px 10px;
+    margin-bottom: 20px;
+    border: 0px;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(119, 119, 119);
+    outline: none;
+    margin-left: 250px;
+}
+
+
+.brochure {
+    display: block;
+    width: 210px;
+    /* height: 48px; */
+    background-color: #1B1464;
+    color: #fff !important;
+    margin: 50px auto;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 10px;
+    transition: all .3s;
+     margin-right: 90px;
+     border: 2px solid #1B1464;
+}
+
+.brochure:hover {
+    background-color: #fff;
+    color: #1B1464 !important;
+    transition: all .3s;
+     border: 2px solid #1B1464;
+}
+.fake-box{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    color: transparent;
+}
+.sec-part{
+    margin-top: -100px;
+}
+
+.chnt {
+    height: 380px;
+    width: 100%;
+    overflow: scroll;
+    overflow-x: hidden;
+
+}
+/* Scrollbar patla karne ke liye */
+.chnt::-webkit-scrollbar {
+    width: 6px; /* scroll bar ki motai yahan control karo */
+}
+
+.chnt::-webkit-scrollbar-track {
+    background: #f4f3ff; /* scroll bar background */
+}
+
+.chnt::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%); /* scroll bar handle */
+    border-radius: 3px;
+}
+
+.chnt::-webkit-scrollbar-thumb:hover {
+    background: #090164;
+}
+/* sec-part */
+.circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border: 1px solid #707070;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.production {
+    width: 50px;
+}
+
+.production img {
+    width: 100%;
+}
+
+.sec-part {
+    margin-block: 50px;
+}
+
+.circle-box {
+    background-color: #fff;
+    padding-block: 10px;
+    border-radius: 20px;
+    margin-top: 9.5px;
+     width: 100%;
+   
+}
+
+.circle-box:hover {
+    box-shadow: 0 0 12px #1B1464;
+}
+
+.circ {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trans-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sec-part h2 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #1B1464;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.blue-heading {
+    width: 100%;
+    height: 60px;
+    background-color: #1B1464;
+    position: relative;
+}
+
+.gredients {
+    width: 1300px;
+    height: 578px;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    position: relative ;
+    
+}
+
+.third {
+    margin-block: 50px;
+}
+
+@media screen and (max-width: 400px) {
+    p {
+        font-size: 12px;
+    }
+
+    h3 {
+        font-size: 14px;
+    }
+
+    h5 {
+        font-size: 16px;
+    }
+    
+}
+
+.third h2 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #3A3A3A;
+    margin-bottom: 10px;
+}
+
+.nsdc {
+width: 300px;
+    padding-top: 10px;
+}
+
+.nsdc img {
+    width: 100%;
+    height: 100%;
+}
+.purpels {
+    text-align: center;
+    width: 200px;
+    height: 5px;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%)
+    
+}
+.skill {
+    width: 300px;
+    padding-top: 10px;
+
+}
+
+.skill img {
+    width: 100%;
+    height: 100%;
+}
+.blue-heading {
+    width: 100%;
+    height: 45px;
+    background-color: #1B1464;
+    position: relative;
+}
+
+.gredient {
+    width: 80%;
+    height: 15px;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    position: absolute;
+    bottom: 0;
+    left: 9%;
+}
+.btn{
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    font-size: 16px;
+     color: #ffff;
+      padding:10px 20px;
+    border: 2px solid ;
+    transition: all .3s;
+     
+   }
+   .btn:hover{
+  background-color: #fff;
+   color:#fff;
+   border: 2px solid #1B1464;
+   transition: all .3s;
+}
+
+ .sizing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	 gap:30px;
+} 
+
+.line {
+    width: 2px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+}
+
+.fourth {
+    margin-bottom: 50px;
+}
+
+.fourth h2 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #3A3A3A;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.automobile img {
+    width: 100%;
+}
+.automobile img span {
+    display: block;
+}
+
+.fourth p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #3A3A3A;
+    line-height: 30px;
+}
+.accordion-button{
+    padding: 0;
+
+}
+.course h2 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #3A3A3A;
+}
+.course h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #3A3A3A;
+    padding-top: 7px;
+}
+
+.purpel {
+    width: 170px;
+    height: 5px;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+}
+
+.course h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #A882CB;
+    padding-top: 20px;
+}
+
+.course span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    padding-left: 10px;
+}
+
+.course-details {
+    border: .5px solid #707070;
+margin-top: 5px;
+    padding-inline: 20px;
+    transition: all .3s;
+}
+.course-details:hover{
+    box-shadow: 0 0 15px #a57fc8a1;
+    transition: all .3s;
+}
+.course-h5 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #A882CB;
+padding-top: 10px;
+
+}
+.accordion-body{
+    padding: 0;
+}
+/*.accordion-button:not(.collapsed){
+    background-color: transparent;
+}*/
+.course p {
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(51, 51, 51);
+    padding-top: 0px;
+}
+
+.course a {
+    display: block;
+    width: 150px;
+    height: 33px;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 30px;
+    text-align: center;
+    margin-block: 20px;
+    transition: all .3s;
+    border: 2px solid #fff;
+}
+.course a:hover{
+    background-color: #1B1464;
+    color: #fff;
+    transition: all .3s;
+    border: 2px solid #1B1464;
+}
+.gap {
+    margin-top: 20px;
+}
+.arrow{
+    width: 50px;
+}
+.arrow img {
+    width: 100%;
+}
+
+.new-style h4 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #A882CB;
+    padding-top: 15px;
+}
+
+.course span {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e1e1e;
+    padding-left: 10px;
+  
+}
+
+.new-style h5 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #A882CB;
+    margin-left: 20px;
+    padding-top: 15px;
+}
+
+.course {
+    margin-bottom: 50px;
+}
+
+.success {
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.success h2 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #3A3A3A;
+    padding-bottom: 50px;
+    margin-top: 50px;
+}
+
+.white-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caro-img {
+    width: 180px;
+    display: block;
+}
+
+.success h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 20px 0;
+    color: #000;
+    text-align: center;
+}
+
+.grey-box {
+    background-color: #fff;
+    padding: 25px 0;
+    border-radius: 20px;
+    opacity: 100%;
+    width: 100%;
+    transition: all .2s;
+}
+
+.grey-box:hover {
+    box-shadow: 0 0 15px #3a3a3a2f;
+    opacity: 100%;
+    transition: all .2s;
+}
+
+.caro-img img {
+    width: 100%;
+}
+
+.tvs {
+    width: 250px;
+}
+
+.tvs img {
+    width: 100%;
+}
+.img-logo img {
+    width: 100%;
+}
+
+.recruiter h2 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #3A3A3A;
+    padding-bottom: 50px;
+    margin-top: 50px;
+}
+
+.copy {
+    width: 100%;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    padding: 10px 0;
+}
+
+.copy-a {
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    display: block;
+    color: #fff;
+}
+.copy-a:hover{
+    color: #fff;
+}
+
+
+
+.copy-now{
+    display: block;
+    height: 30px;
+    line-height: 25px;
+    font-size: 10px;
+    color: #ffffff;
+    border-radius: 5px;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 2px;
+}
+
+.copy-now:hover{
+    color: #1B1464;
+    background-color: #ffffff;
+}
+.hiding{
+    display: none;
+}
+.hidings{
+    display: none;
+}
+
+@media only screen and (max-device-width: 768px){
+.copy{
+    position:fixed;
+    bottom:0;
+    left:0;
+    z-index: 999;
+}
+.hiding{
+    display:block;
+}
+.hidings{
+    display:block;
+}
+.chnt {
+    height: auto;
+    width: 100%;
+    overflow: hidden;
+
+}
+.copy-a{
+    display: none;
+}
+
+.logo {
+    width: 350px;
+    height: 100px;
+}
+.banner {
+    padding-block: 0px !important;
+}
+.ban span img {
+    width: 95%;
+}
+.ban span{
+    display: block;
+}
+
+.ban2 span img {
+    width: 120%;
+}
+.ban2 span{
+    display: block;
+}
+.admission img {
+    width: 65%;
+    padding-bottom: 20px;
+    margin-left: 220px;
+    padding-top: 5px;
+   }
+.logo img {
+    width: 100%;
+    height: 100%;
+    padding-bottom: 20px;
+}
+.success{
+    margin-bottom: 50px;
+}
+
+.blue-heading {
+    width: 100%;
+     height: 33px !important; 
+    background-color: #1B1464;
+    position: relative;
+
+}
+.gredient {
+    width: 80%;
+    height: 15px;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    position: absolute;
+    bottom: 0;
+    left:40px;
+}
+.sizing {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+ 
+}
+/*.banner {
+   display:block;
+    background-position: top left;
+    width: 100%;
+}*/
+.ban2 span{
+    display: block;
+}
+.ban2 span img {
+   width: 125%;
+
+}
+.logo img {
+    width: 100%;
+    height: 100%;
+    
+    padding-bottom: 20px;
+}
+.automobile span img {
+    width: 100%;
+}
+.automobile span {
+    display: block;
+}
+.fourth h2 {
+    font-size: 20px;
+}
+
+.cc input {
+    width: 90%;
+    padding: 10px 10px;
+    margin-bottom: 10px;
+    margin-left: 90px;
+    border: 0px;
+    font-size: 12px;
+    font-weight: 300;
+    color: rgb(119, 119, 119);
+    outline: none;
+}
+.cc select {
+    width: 90%;
+    padding: 15px 10px;
+    margin-bottom: 10px;
+    margin-left: 90px;
+    border: 0px;
+    font-size: 12px;
+    font-weight: 300;
+    color: rgb(119, 119, 119);
+    outline: none;
+}
+.admission {
+
+    display: block;
+     margin: 0 auto;
+/*    margin-bottom: 10px;*/
+    margin-top: 20px !important;
+}
+.new-style h5 {
+    margin-left: 10px !important;
+    margin-top: 10px !important;
+}
+.course a {
+    width: 120px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 16px;
+    text-align: center !important;
+}
+ .course h5 {
+    font-size: 16px;
+    text-align: center !important;
+}
+.course p {
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(51, 51, 51);
+    text-align: center !important;
+    }
+.course a {
+    width: 120px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 16px;
+    margin-left: 290px;
+}
+
+.course h5 {
+    font-size: 25px;
+    padding-top: 10px !important;
+}
+.admission img {
+    width: 70%;
+    margin-left: 98px !important;
+   padding-bottom: 7px;
+   }
+   
+  .brochure {
+    display: block;
+    height: 40px;
+    background-color: #1B1464;
+    color: #fff;
+    margin: 10px auto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 5px;
+    transition: all .3s;
+    margin-left: 147px;
+     border: 2px solid #1B1464;
+}
+
+.brochure:hover {
+    background-color: #fff;
+    color: #1B1464;
+    transition: all .3s;
+     border: 2px solid #1B1464;
+}
+.fourth p {
+    font-size: 14px;
+    margin-top: 20px;
+    text-align: center;
+}
+.btn {
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    font-size: 10px;
+    color: #ffff;
+    padding: 8px 14px;
+    border: 2px solid;
+    transition: all .3s;
+     /* margin-left: 310px !important; */
+}
+
+
+}
+@media only screen and (max-device-width: 414px){
+
+
+.banner {
+    padding-block: 0px !important;
+}
+
+
+.ban2 span{
+    display: block !important;
+}
+
+
+.logo {
+    width: 350px;
+    height: 100px;
+}
+.admission img {
+    width: 65%;
+    padding-bottom: 20px;
+    margin-left: 220px;
+    padding-top: 0px;
+   }
+   .ban2 span img {
+   width: 100%;
+   padding-bottom: 0px !important;
+
+}
+.logo img {
+    width: 100%;
+    height: 100%;
+    padding-bottom: 20px;
+}
+.ban span img {
+    width: 85%;
+     margin-left: 27px !important;
+}
+.admission img {
+    width: 100%;
+    margin-left: 0px !important;
+    
+   }
+.cc{
+    margin-left: 50px;
+}
+   .cc input {
+    width: 98%;
+    padding: 10px 10px;
+    margin-bottom: 5px;
+    margin-left: -20px;
+    border: 0px;
+    font-size: 14px;
+    font-weight: 200;
+    color: rgb(119, 119, 119);
+    outline: none;
+}
+.cc select {
+    width: 98%;
+    padding: 15px 10px;
+    margin-bottom: 5px;
+    margin-left: -20px;
+    border: 0px;
+    font-size: 14px;
+    font-weight: 200;
+    color: rgb(119, 119, 119);
+    outline: none;
+}
+.banner2{
+    margin-top: 10px;
+    margin-bottom: 30px;
+
+}
+.admission img {
+    padding-bottom: 7px;
+    padding-top: 1px ;
+}
+.line{
+    height: 20px;
+    width:5px;
+    color: #1e1e1e;
+}
+.course h5 {
+    font-size: 16px;
+    text-align: left !important;
+    padding-top: 10px !important;
+}
+
+.course a {
+    width: 100px !important;
+    height: 30px !important;
+    line-height: 30px !important;
+    font-size: 12px !important;
+    text-align: center !important;
+    margin-left: 2px !important;
+}
+.circle-box {
+    margin-top: 11.5px ! important;
+}
+
+
+
+
+
+.btn {
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    font-size: 15px;
+    color: #ffff;
+    padding: 8px 14px;
+    border: 2px solid;
+    transition: all .3s;
+     /* margin-left: 137px !important; */
+}
+.gredient {
+    width: 80%;
+    height: 10px;
+    background: rgb(248, 80, 148);
+    background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    position: absolute;
+    bottom: 0;
+    left: 38px;
+}
+.sec-part h2 {
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    color: #1B1464;
+    text-align: center;
+    margin-top: 25px;
+    padding-left: 5px;
+    padding-right: 5px;
+
+
+}
+.course p {
+    font-size: 12px !important;
+    text-align: left ! important;
+}
+
+.app{
+    text-align: center !important;
+}
+.new-style h5 {
+    font-size: 11px;
+    padding-top: 20px;
+}
+
+.brochure {
+    height: 44px !important;
+    line-height: 24px !important;
+    font-size: 20px !important;
+    padding-bottom: 20px !important;
+    margin-bottom: 30px !important;
+}
+.fourth p {
+    font-size: 14px;
+    margin-top: 20px;
+    text-align: left;
+}
+.new-style h5 {
+    font-size: 8px important;
+    padding-top: 0px !important;
+}
+.recruiter{
+    margin-bottom: 10px !important;
+}
+.hiding{
+    border-right: 1px solid #fff;
+}
+
+.faq {
+    margin-bottom: 80px !important;
+}
+
+}
+
+
+.whos {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.whos:hover {
+    box-shadow: 0 0 20px #1B1464;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+
+   .card-hover-effect {
+        transition: all 0.3s ease;
+    }
+    .card-hover-effect:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    .text-gradient {
+        background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .text-gradient-icon {
+        background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .btn-gradient-custom {
+        background: #1B1464;
+        transition: all 0.3s ease;
+    }
+    .btn-gradient-custom:hover {
+        background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .bg-gradient-custom {
+        background: linear-gradient(90deg, rgba(248, 80, 148, 1) 35%, rgba(130, 2, 218, 1) 100%);
+    }
+
+    .accordion {
+  --bs-accordion-btn-focus-box-shadow: none !important;
+
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--bs-accordion-active-color);
+    background-color: transparent !important;
+    box-shadow: inset 0 calc(-1 * var(--bs-accordion-border-width)) 0 var(--bs-accordion-border-color);
+}

@@ -1,0 +1,566 @@
+@media only screen and (max-width:1024px) {
+    .logo {
+        width: 250px;
+    }
+
+    .banner {
+        padding-block: 70px;
+    }
+
+    .banner-form input {
+        width: 400px;
+    }
+
+    .brochure {
+        width: 250px;
+        height: 40px;
+        line-height: 40px;
+        font-size: 16px;
+    }
+
+    .third {
+        margin-block: 30px;
+    }
+
+    .third h2 {
+        padding-bottom: 10px;
+        font-size: 30px;
+    }
+
+
+    .line {
+        width: 3px;
+        height: 200px;
+    }
+
+    .fourth h2 {
+        font-size: 40px;
+    }
+
+    .fourth p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .course h2 {
+        font-size: 40px;
+    }
+
+    .course h3 {
+        font-size: 25px;
+    }
+
+    .purpel {
+        width: 250px;
+        height: 6px;
+    }
+
+    .course h4 {
+        font-size: 28px;
+    }
+
+    .course span {
+        font-size: 26px;
+    }
+
+    .course h5 {
+        font-size: 34px;
+    }
+
+    .course p {
+        font-size: 14px;
+    }
+
+    .course a {
+        width: 170px;
+        font-size: 20px;
+    }
+
+    .course h3 {
+        font-size: 25px;
+    }
+
+    .arrow {
+        width: 50px;
+    }
+
+    .success h2 {
+        font-size: 40px;
+    }
+
+    .success h3 {
+        font-size: 25px;
+    }
+
+    .tvs {
+        width: 200px;
+    }
+
+    .recruiter h2 {
+        font-size: 40px;
+    }
+}
+
+
+@media only screen and (max-width:992px) {
+
+    .brochure {
+        width: 220px;
+        font-size: 14px;
+    }
+
+    .sec-part h2 {
+        font-size: 14px;
+    }
+
+    .circle {
+        width: 70px;
+        height: 70px;
+    }
+
+    .production {
+        width: 40px;
+    }
+
+
+}
+
+@media only screen and (max-width:768px) {
+
+    .banner {
+        padding-block: 40px;
+    }
+
+    .course h3 {
+        font-size: 25px;
+    }
+
+    .sec-part {
+        margin-block: 30px;
+    }
+
+    .course h4 {
+        font-size: 22px;
+        padding-top: 20px;
+    }
+
+    .course span {
+        font-size: 20px;
+    }
+
+    .course h5 {
+        font-size: 25px;
+        padding-top: 20px;
+    }
+
+    .nsdc {
+        width: 200px;
+    }
+
+    .skill {
+        width: 200px;
+    }
+
+    .course a {
+        width: 120px;
+        height: 40px;
+        line-height: 40px;
+        font-size: 16px;
+    }
+    .circle-box{
+        margin-top: 2.5px;
+    }
+    .course-details {
+        padding-block: 5px;
+        padding-inline: 10px;
+    }
+
+    .course h3 {
+        font-size: 20px;
+    }
+
+    .arrow {
+        width: 40px;
+    }
+
+    .purpel {
+        width: 100px;
+        height: 3px;
+    }
+
+    .course h4 {
+        font-size: 16px;
+
+    }
+
+    .course span {
+        font-size: 14px;
+    }
+
+    .course h5 {
+        font-size: 16px;
+    }
+
+    .course span {
+        padding-left: 5px;
+        font-size: 14px;
+    }
+
+    .new-style h5 {
+        margin-left: 10px;
+    }
+
+    .admission {
+        width: 400px;
+
+    }
+
+    .banner-form input {
+        display: block;
+        margin: 0 auto;
+        margin-top: 0px;
+        margin-top: 10px;
+    }
+    .banner-form input {
+        background-color: transparent;
+        color: #ffffff;
+        border-bottom: .5px solid rgb(241, 241, 241);
+    }
+    .fourth h2 {
+        font-size: 25px;
+    }
+
+    .fourth {
+        margin-block: 25px;
+    }
+
+    .course h2 {
+        font-size: 25px;
+    }
+
+    .course h3 {
+        font-size: 18px;
+    }
+
+    .success h2 {
+        font-size: 25px;
+        padding-bottom: 10px;
+        margin-top: 25px;
+    }
+
+    .success h3 {
+        font-size: 14px;
+    }
+
+    .success {
+        margin-block: 30px;
+    }
+
+    .caro-img {
+        width: 120px;
+    }
+
+    .tvs {
+        width: 100px;
+    }
+ .grey-box {
+        padding: 15px 0;
+    }
+
+    .recruiter h2 {
+        font-size: 25px;
+        margin-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .copy-a {
+        font-size: 12px;
+    }
+
+    .blue-heading {
+        height: 30px;
+    }
+
+    .fourth p {
+        font-size: 14px;
+        margin-top: 20px;
+    }
+
+    .logo {
+        width: 100%;
+    }
+
+    .banner {
+        background-attachment: fixed;
+        background-position: top left;
+    }
+}
+
+@media only screen and (max-width:576px) {
+
+    .admission {
+        display: block;
+        margin: 0 auto;
+        width: 200px;
+    }
+
+    .banner-form input {
+        display: block;
+        margin: 15px auto;
+        width: 300px;
+        padding: 4px;
+    }
+
+    .line {
+        width: 2px;
+        height: 100%;
+    }
+
+
+    .third h2 {
+        font-size: 25px;
+    }
+
+    .fourth h2 {
+        font-size: 30px;
+    }
+
+    .success h2 {
+        font-size: 25px;
+        padding-bottom: 25px;
+    }
+
+    .success h3 {
+        font-size: 20px;
+    }
+
+    .recruiter h2 {
+        font-size: 25px;
+    }
+
+    .copy a {
+        font-size: 14px;
+    }
+
+    .gapping {
+        margin-top: 10px;
+    }
+
+
+}
+
+@media only screen and (max-width: 480px) {
+
+    .copy-a {
+        display: none;
+    }
+
+    .hiding {
+        display: block;
+    }
+
+    .recruiter h2 {
+        font-size: 20px;
+        margin-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .success h2 {
+        font-size: 20px;
+        padding-bottom: 15px;
+    }
+
+    .success {
+        margin-block: 0px;
+    }
+
+    .success h3 {
+        font-size: 14px;
+    }
+
+    .caro-img {
+        width: 90px;
+    }
+
+    .course h3 {
+        font-size: 16px;
+    }
+
+    .course h4 {
+        font-size: 11px;
+        padding-top: 10px;
+    }
+
+    .course span {
+        padding-left: 3px;
+        font-size: 10px;
+    }
+
+    .new-style h5 {
+        font-size: 11px;
+        padding-top: 10px;
+    }
+
+    .course h2 {
+        font-size: 20px;
+    }
+
+    .fourth h2 {
+        font-size: 20px;
+    }
+
+    .nsdc {
+        width: 150px;
+    }
+
+    .skill {
+        width: 150px;
+    }
+
+    .third h2 {
+        font-size: 20px;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+    }
+
+    .production {
+        width: 30px;
+    }
+
+    .logo {
+        width: 100%;
+    }
+    
+    .grey-box {
+        padding: 0;
+    }
+}
+
+@media only screen and (max-width: 428px) {
+
+    .copy-a {
+        display: none;
+    }
+
+    .hiding {
+        display: block;
+    }
+
+    .recruiter h2 {
+        font-size: 20px;
+        margin-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .success h2 {
+        font-size: 20px;
+        padding-bottom: 15px;
+    }
+
+    .success {
+        margin-block: 0px;
+    }
+
+    .success h3 {
+        font-size: 14px;
+    }
+
+    .caro-img {
+        width: 90px;
+    }
+
+    .course h3 {
+        font-size: 16px;
+    }
+
+    .course h4 {
+        font-size: 15px;
+        padding-top: 10px;
+    }
+
+    .course span {
+        padding-left: 3px;
+        font-size: 13px;
+    }
+
+    .new-style h5 {
+        font-size: 14px;
+        padding-top: 10px;
+    }
+
+    .course h2 {
+        font-size: 20px;
+    }
+
+    .fourth h2 {
+        font-size: 20px;
+    }
+
+    .nsdc {
+        width: 150px;
+    }
+
+    .skill {
+        width: 150px;
+    }
+
+    .third h2 {
+        font-size: 20px;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+    }
+
+    .production {
+        width: 30px;
+    }
+
+    .logo {
+        width: 100%;
+    }
+}
+
+
+
+
+@media only screen and (max-width:384px) {
+    .admission {
+        width: 200px;
+    }
+
+    .sec-part h2 {
+        font-size: 12px;
+    }
+
+    .brochure {
+        width: 150px;
+        font-size: 12px;
+        line-height: 30px;
+        height: 30px;
+    }
+
+    .blue-heading {
+        height: 20px;
+    }
+
+    .fourth p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    .sec-part {
+        margin-block: 25px;
+    }
+
+    .circle-box {
+        padding-block: 5px;
+        margin-top: 1.5px;
+    }
+}

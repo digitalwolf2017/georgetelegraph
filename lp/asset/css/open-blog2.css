@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flexes {
+    display: flex;
+    align-items: center;
+}
+
+.automotive h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #188ad6;
+    margin-top: 50px;
+}
+
+.automotive h3 {
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+.text-side h4 {
+    font-size: 16px;
+    color: rgb(58, 58, 58);
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.text-side {
+    margin-left: 20px;
+}
+
+.open-img {
+    width: 100%;
+    height: 300px;
+    margin-top: 10px;
+}
+
+.open-img img {
+    width: 100%;
+    height: 100%;
+}
+
+.automotive p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.posts-tags {
+    width: 100%;
+    height: 40px;
+    display: block;
+    text-align: center;
+    line-height: 40px;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    background-color: rgb(36, 35, 35);
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.brown {
+    background-color: #d69318;
+    padding-inline: 10px;
+    padding-bottom: 10px ;
+    margin-bottom: 10px;
+}
+
+.brown h2 {
+    color: #422b00;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    padding-block: 10px;
+    margin-top: 15px;
+}
+
+.brown input {
+    width: 100%;
+    outline: none;
+    border: 0;
+    padding-block: 3px;
+    padding-left: 15px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #2e2e2e;
+    border-radius: 3px;
+    margin-top: 8px;
+}
+
+.brown textarea {
+    border-radius: 3px;
+    margin-top: 8px;
+    outline: none;
+    border: 0;
+    padding-top: 3px;
+    padding-left: 15px;
+    font-size: 15.6px;
+    font-weight: 400;
+    color: #2e2e2e;
+}
+
+.brown h4 {
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    padding-block: 5px;
+}
+.social-area{
+    display: flex;
+    margin-left: 40px;
+}
+ .social {
+    display: block;
+    background-color: #186ad6;
+     border: 1px solid #186ad6;
+    width: 80px;
+    height: 25px;
+    line-height: 25px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    text-decoration: none;
+    border-radius:5px;
+    margin-top: 10px;
+} 
+
+.social:hover{
+    background-color: #fff;
+    color: #186ad6;
+    border: 1px solid #186ad6;
+    width: 80px;
+    height: 25px;
+    
+}
+
+
+
+.social-2 {
+    display: block;
+    background-color: #188ad6;
+     border: 1px solid #186ad6;
+    width: 80px;
+    height: 25px;
+    line-height: 25px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    text-decoration: none;
+    border-radius:5px;
+    margin-left: 10px;
+    margin-top: 10px;
+} 
+.social-2:hover{
+    background-color: #fff;
+    color: #186ad6;
+    border: 1px solid #186ad6;
+    
+}
+.social-3 {
+    display: block;
+    background-color: #b60404;
+      border: 1px solid #b60404;
+
+    width: 80px;
+    height: 25px;
+    line-height: 25px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    text-decoration: none;
+    border-radius:5px;
+    margin-top: 10px;
+ margin-left: 10px;
+}
+.social-3:hover{
+    background-color: #fff;
+    color: #b60404 ;
+    border: 1px solid #b60404;
+    
+}
+@media only screen and (max-device-width: 768px){
+
+   .automotive h3 {
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+    margin-top: 15px !important;
+}
+.automotive p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+    text-align: center !important;
+}
+.social-area {
+    display: flex;
+    align-items: center;
+    margin-left: 30px !important;
+}
+
+}
+@media only screen and (max-device-width: 414px){
+
+.automotive h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #188ad6;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.automotive h3 {
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.text-side h4 {
+    font-size: 16px;
+    color: rgb(58, 58, 58);
+    font-weight: 600;
+    margin-top: 10px;
+    text-align: center;
+}
+.flexes {
+    display: flex;
+    align-items: center;
+    margin-left: 35px;
+}
+.automotive p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.social-area {
+    display: flex;
+    align-items: center;
+    margin-left: 41px !important;
+}
+
+
+
+
+
+
+} 
